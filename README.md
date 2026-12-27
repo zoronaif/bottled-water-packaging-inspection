@@ -108,6 +108,4 @@ The local dashboard supports image inspection, video inspection, and object trac
 
 Public deployment and final performance evaluation are still in progress.
 
-## 10. Author
 
-Developed as an individual academic project for the Deep Learning for Real-World Applications assignment.
