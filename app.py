@@ -48,7 +48,7 @@ st.title("Bottled Water Packaging Inspection")
 
 st.write(
     "Deep Learning-Based Object Detection "
-    "Using YOLO11n"
+    "Using YOLOv8n"
 )
 
 st.caption(
@@ -305,7 +305,7 @@ elif mode == "Video Inspection":
 
                     start_time = time.perf_counter()
 
-                    # YOLO11n + ByteTrack
+                    # YOLOv8n + ByteTrack
                     results = model.track(
                         source=frame,
                         persist=True,
