@@ -1,7 +1,6 @@
 
 streamlit==1.69.0
 ultralytics==8.4.262
-opencv-python-headless==4.10.0.84
 Pillow==13.0.0
 pandas==2.2.3
 numpy==1.26.4
